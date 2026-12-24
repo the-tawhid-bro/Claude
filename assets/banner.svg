@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title desc">
+  <title id="title">How Was ChatGPT Built Without Claude? The Real Story</title>
+  <desc id="desc">A timeline from Dario Amodei joining OpenAI in 2016, through GPT-3 and the founding of Anthropic, to ChatGPT launching in November 2022 and Claude in March 2023.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="0.55" stop-color="#101a33"/>
+      <stop offset="1" stop-color="#1d1030"/>
+    </linearGradient>
+    <linearGradient id="roadA" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#10a37f"/>
+      <stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="roadB" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d97757"/>
+      <stop offset="1" stop-color="#f2a65a"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#10a37f" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#10a37f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#d97757" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#d97757" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <circle cx="180" cy="110" r="260" fill="url(#glowA)"/>
+  <circle cx="1130" cy="540" r="280" fill="url(#glowB)"/>
+
+  <!-- faint grid -->
+  <g stroke="#ffffff" stroke-opacity="0.045">
+    <path d="M0 128H1280M0 256H1280M0 384H1280M0 512H1280"/>
+    <path d="M160 0V640M320 0V640M480 0V640M640 0V640M800 0V640M960 0V640M1120 0V640"/>
+  </g>
+
+  <text x="640" y="92" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="6" fill="#8ea2c9">THE REAL STORY</text>
+  <text x="640" y="168" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="63" font-weight="800" fill="#f4f7ff">How Was ChatGPT Built</text>
+  <text x="640" y="238" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="63" font-weight="800" fill="#f4f7ff">Without <tspan fill="#f2a65a">Claude</tspan>?</text>
+  <text x="640" y="288" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#b9c6e4">Same starting point. Two different roads.</text>
+
+  <!-- shared road, then the split -->
+  <path d="M110 470 H560" stroke="#5b729f" stroke-width="7" stroke-linecap="round"/>
+  <path d="M560 470 C 760 470, 900 408, 1170 408" fill="none" stroke="url(#roadA)" stroke-width="7" stroke-linecap="round"/>
+  <path d="M560 470 C 760 470, 900 532, 1170 532" fill="none" stroke="url(#roadB)" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- nodes -->
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <circle cx="150" cy="470" r="13" fill="#0b1020" stroke="#8ea2c9" stroke-width="5"/>
+    <text x="150" y="428" font-size="23" font-weight="700" fill="#f4f7ff">2016</text>
+    <text x="150" y="516" font-size="19" fill="#9fb0d4">Dario joins OpenAI</text>
+
+    <circle cx="360" cy="470" r="13" fill="#0b1020" stroke="#8ea2c9" stroke-width="5"/>
+    <text x="360" y="428" font-size="23" font-weight="700" fill="#f4f7ff">2020</text>
+    <text x="360" y="516" font-size="19" fill="#9fb0d4">GPT-3</text>
+
+    <circle cx="560" cy="470" r="15" fill="#f4f7ff"/>
+    <text x="560" y="424" font-size="23" font-weight="700" fill="#f4f7ff">2021</text>
+    <text x="560" y="516" font-size="19" fill="#9fb0d4">Anthropic founded</text>
+
+    <circle cx="1010" cy="414" r="13" fill="#0b1020" stroke="#34d399" stroke-width="5"/>
+    <text x="1010" y="372" font-size="23" font-weight="700" fill="#7ee8c7">Nov 2022 · ChatGPT</text>
+
+    <circle cx="1010" cy="526" r="13" fill="#0b1020" stroke="#f2a65a" stroke-width="5"/>
+    <text x="1010" y="580" font-size="23" font-weight="700" fill="#ffc79a">Mar 2023 · Claude</text>
+  </g>
+
+  <text x="640" y="618" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" letter-spacing="3" fill="#7286ad">THE TAWHID BRO</text>
+</svg>

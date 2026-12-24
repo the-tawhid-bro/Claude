@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Watch the video
+    url: https://youtube.com/shorts/MNtdm8kwB0Q
+    about: The Short this repository accompanies
+  - name: The Tawhid Bro
+    url: https://thetawhidbro.vercel.app
+    about: More short, source-backed AI stories
