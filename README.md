@@ -15,11 +15,14 @@
 [![GitHub forks](https://img.shields.io/github/forks/the-tawhid-bro/Claude?style=for-the-badge&logo=github)](https://github.com/the-tawhid-bro/Claude/forks)
 [![Last commit](https://img.shields.io/github/last-commit/the-tawhid-bro/Claude?style=for-the-badge)](https://github.com/the-tawhid-bro/Claude/commits/main)
 
-[Watch](#watch-the-video) · [The 30-second answer](#the-30-second-answer) · [Timeline](#timeline) · [Who built what](#who-actually-built-what) · [FAQ](#faq) · [Sources](SOURCES.md)
+[Watch](#watch-the-video) · [The 30-second answer](#the-30-second-answer) · [Timeline](#timeline) · [Who built what](#who-actually-built-what) · [FAQ](#faq) · [Sources](SOURCES.md) · [Disclaimer](#disclaimer)
 
 </div>
 
 ---
+
+> [!NOTE]
+> **Disclaimer:** This video and repository are for **entertainment and educational purposes only**. We are **not insulting, mocking, or defaming anyone** — not Sam Altman, not Dario or Daniela Amodei, and not OpenAI or Anthropic. See the full [disclaimer](#disclaimer) below.
 
 ## Watch the video
 
@@ -146,12 +149,21 @@ Made by **[The Tawhid Bro](https://thetawhidbro.vercel.app)** — short, source-
 
 If this cleared up the timeline for you, a ⭐ helps other people find it.
 
+## Disclaimer
+
+- **Entertainment & education only.** This video and repository are made for entertainment and educational purposes. The title is a joke format, not an accusation.
+- **No insult intended.** We are not insulting, mocking, defaming, or targeting anyone — including Sam Altman, Dario Amodei, Daniela Amodei, Tom Brown, or anyone at OpenAI or Anthropic. Every person named here is credited for real work they did.
+- **Not affiliated.** This is an unofficial, independent project. It is not affiliated with, endorsed by, or sponsored by OpenAI, Anthropic, or any person or company mentioned. ChatGPT, Claude, and all other names and trademarks belong to their respective owners.
+- **Simplified summary.** A Short and a README cannot cover the full history. Dates and claims are simplified and tied to sources in [SOURCES.md](SOURCES.md) — please check the primary sources before quoting this anywhere serious.
+- **Corrections welcome.** If anything here is inaccurate, open a correction issue with a source and it will be fixed. See [CONTRIBUTING.md](CONTRIBUTING.md).
+- **No professional advice.** Nothing here is business, legal, or investment advice.
+
 ---
 
 <div align="center">
 
 *Same starting point. Two different roads.*
 
-<sub>Unofficial educational project. Not affiliated with OpenAI or Anthropic. ChatGPT and Claude are trademarks of their respective owners.</sub>
+<sub>Unofficial entertainment & educational project. Not affiliated with OpenAI or Anthropic.</sub>
 
 </div>

@@ -2,6 +2,8 @@
 
 *Companion notes for the Short: [How Was ChatGPT Built Without Claude?](https://youtube.com/shorts/MNtdm8kwB0Q)*
 
+> **Disclaimer:** This video and these notes are for **entertainment and educational purposes only**. We are **not insulting, mocking, or defaming anyone**. This is an unofficial project, not affiliated with or endorsed by OpenAI, Anthropic, or any person mentioned. Full disclaimer in the [README](../README.md#disclaimer).
+
 Everyone asks how Sam Altman built ChatGPT without Claude.
 Nobody asks who led the team behind GPT-3.
 
