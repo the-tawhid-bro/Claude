@@ -10,10 +10,10 @@
 
 **Claude had not launched yet. But some of the people who would create Claude had already helped build the road to ChatGPT.**
 
-[![Watch the Short](https://img.shields.io/badge/▶_Watch_the_Short-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/shorts/MNtdm8kwB0Q)
-[![GitHub stars](https://img.shields.io/github/stars/the-tawhid-bro/Claude?style=for-the-badge&logo=github)](https://github.com/the-tawhid-bro/Claude/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/the-tawhid-bro/Claude?style=for-the-badge&logo=github)](https://github.com/the-tawhid-bro/Claude/forks)
-[![Last commit](https://img.shields.io/github/last-commit/the-tawhid-bro/Claude?style=for-the-badge)](https://github.com/the-tawhid-bro/Claude/commits/main)
+[![Watch the Short](https://img.shields.io/badge/▶_Watch_the_Short-YouTube-C4744E?style=for-the-badge&logo=youtube&logoColor=FAF5EC&labelColor=33302A)](https://youtube.com/shorts/MNtdm8kwB0Q)
+[![GitHub stars](https://img.shields.io/github/stars/the-tawhid-bro/Claude?style=for-the-badge&logo=github&color=8A9B7C&labelColor=33302A)](https://github.com/the-tawhid-bro/Claude/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/the-tawhid-bro/Claude?style=for-the-badge&logo=github&color=CBB894&labelColor=33302A)](https://github.com/the-tawhid-bro/Claude/forks)
+[![Last commit](https://img.shields.io/github/last-commit/the-tawhid-bro/Claude?style=for-the-badge&color=A08B64&labelColor=33302A)](https://github.com/the-tawhid-bro/Claude/commits/main)
 
 [Watch](#watch-the-video) · [The 30-second answer](#the-30-second-answer) · [Timeline](#timeline) · [Who built what](#who-actually-built-what) · [FAQ](#faq) · [Sources](SOURCES.md) · [Disclaimer](#disclaimer)
 
